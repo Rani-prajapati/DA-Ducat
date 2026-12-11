@@ -413,9 +413,9 @@ b= 20
 # diff= a-b
 # print(diff)
 
-class Student:
+# class Student:
 
-    def _init_(self, fullname)
+#     def _init_(self, fullname)
 
 
 
@@ -429,6 +429,331 @@ class Student:
 # print(car1.brand)
 
 # car2 = Car()
+
+# thislist = [1,2,3,4,5]
+# print(thislist)
+
+# name = "Rani"
+# age = 20
+# price = 5.25
+
+# print("Name:", name)
+# print("age:", age)
+# print("price:", price)
+
+
+# DATA TYPES IN PYTHON
+# 1. Integers
+# 2. Float
+# 3. String
+# 4. Boolean
+# 5. None
+
+
+#INPUT AND OUTPUT 
+# for input we have to use input() function and for output we have to use print() function.and we can use format specifiers to print the output in a specific format.
+# Var_name = input()
+
+
+# Type of opertors 
+# Arithmetic operators
+# Relational operators
+# Assignment operators
+# logical operators
+
+
+
+#Arithmetic operators
+# a=10
+# b=5
+# print("add", a+b)
+# print("sub", a-b)
+# print("multi", a*b)
+# print("div", a/b)
+# print("modlues", a%b)
+# print("power", a**b)
+
+#Relational operators
+# a = 50
+# b = 20
+# print (a==b)
+# print (a!=b)
+# print (a>b)
+# print (a<b)
+# print (a>=b)
+# print (a<=b)
+
+# Assignment operators
+# num = 10
+# num = num+10
+# print("num:", num)
+
+
+# num = num-10
+# print("num:",num)
+
+
+# num = num*10
+# print("num:", num)
+
+# num = num/10
+# print("num:", num)
+
+
+# num = num%10
+# print("num:", num)
+
+
+#Logical operetors
+# a = 50
+# b = 30
+
+# print (not 'false')
+# print (not (a>b))
+
+# val1 = True
+# val2 = False
+# print ("and operators:", val1 and val2)
+
+# print("Rani Prajapati")
+
+# name = "Rani" 
+# age = 22
+# price = 5.25
+
+
+# print(type(name))
+# print(type(age))
+# print(type(price))
+# name = input("enter your name:")
+
+
+
+
+
+
+
+
+print("rani prajapati")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
