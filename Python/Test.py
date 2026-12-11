@@ -534,7 +534,7 @@ b= 20
 
 
 
-print("rani prajapati")
+print("rani prajapati");
 
 
 
